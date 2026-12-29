@@ -569,6 +569,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* the gold focus ring is for keyboards only, never after a tap */
 html:not(.kb) :focus,html:not(.kb) :focus-visible{outline:none!important}
 .aph{margin:22px 4px 10px;font-size:19px;font-weight:600;letter-spacing:-.03em}.row.here{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--a) 60%,#0000)}.row.here em{flex:none;font-style:normal;font-size:13px;color:var(--a)}.aps small,.aph+.row small{text-wrap:pretty}
+/* Amiri letters reach well below the line: keep them clear of the title under them */
+.hn{padding-bottom:.42em}
+.hnm{line-height:1.5;padding-bottom:9px}
+#splash em{padding-bottom:4px}
 </style></head><body>
 <div id="app"><canvas id="stage" aria-hidden="true"></canvas><img id="flat" alt="" hidden>
  <main id="view"></main>
