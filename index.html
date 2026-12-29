@@ -566,6 +566,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #splash p{flex:none;margin-top:6px}
 .hn{line-height:1.75}
 .cah p{line-height:1.75}
+/* the gold focus ring is for keyboards only, never after a tap */
+html:not(.kb) :focus,html:not(.kb) :focus-visible{outline:none!important}
 </style></head><body>
 <div id="app"><canvas id="stage" aria-hidden="true"></canvas><img id="flat" alt="" hidden>
  <main id="view"></main>
@@ -576,5 +578,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  <div id="splash"><canvas aria-hidden="true"></canvas><strong>Noor</strong><em lang="ar" dir="rtl">نُّورٌ عَلَىٰ نُورٍ</em><p>Light upon light. Quran 24:35</p></div>
 </div>
 <script>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&display=swap';document.head.append(l);}</script>
+<script>addEventListener('keydown',e=>{if(/^(Tab|Arrow|Home$|End$)/.test(e.key))document.documentElement.classList.add('kb');},true);addEventListener('pointerdown',()=>document.documentElement.classList.remove('kb'),true);</script>
 <script src="duas.js"></script><script src="quran.js"></script><script src="lights.js"></script><script src="path.js"></script><script src="tales.js"></script><script src="index114.js"></script><script src="geo.js"></script><script src="map.js"></script><script src="beads.js"></script><script src="time.js"></script><script src="icons.js"></script><script src="stage.js"></script><script src="sound.js"></script><script src="masjid.js"></script><script src="more.js"></script><script src="app.js"></script><script src="pwa.js"></script>
 </body></html>
